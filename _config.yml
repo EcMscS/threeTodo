@@ -17,7 +17,7 @@ appstore_link: https://apps.apple.com/us/app/three-todo/id882164264
 playstore_link:
 presskit_download_link:
 
-app_icon: assets/appicon.jpg
+app_icon: assets/appicon.png
 app_name: Three Todo
 app_price:                                          # Filled from the App Store lookup. Leave blank.
 app_tagline: Made for procrastinators, by procrastinators.
