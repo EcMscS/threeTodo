@@ -11,17 +11,18 @@ Made for procrastinators, by procrastinators. A calm todo list: three tasks at a
 
 ## v3 screenshots
 
-Real v3 captures replace the dashed placeholders on the home page. Put them in [`assets/screenshots/`](assets/screenshots/) with these names:
+The home page uses the shipped Three Todo 3.0 captures in [`assets/screenshots/`](assets/screenshots/):
 
 | File | Shows | Size |
 |---|---|---|
-| `iphone-main.png` | iPhone · Your three | 1170 × 2532 |
-| `iphone-notes.png` | iPhone · card flip / notes | 1170 × 2532 |
-| `iphone-queue.png` | iPhone · Up next / Your story | 1170 × 2532 |
-| `watch.png` | Apple Watch | 396 × 484 |
-| `iphone-duo.png` | iPhone Duo / foldable open | 2048 × 1408 |
+| `iphone-main.png` | iPhone · Your three | 1206 × 2622 |
+| `iphone-notes.png` | iPhone · card flip / notes | 1206 × 2622 |
+| `iphone-queue.png` | iPhone · Up next | 1206 × 2622 |
+| `watch.png` | Apple Watch · Your three | 422 × 514 |
+| `iphone-duo-cover.png` | iPhone Duo · cover | 1398 × 2034 |
+| `iphone-duo.png` | iPhone Duo · unfolded | 2853 × 2007 |
 
-See `assets/screenshots/README.md` for capture notes. Price continues to come from the App Store lookup API — do not hardcode it.
+Price continues to come from the App Store lookup API — do not hardcode it.
 
 ## Local preview
 

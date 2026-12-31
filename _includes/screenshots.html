@@ -1,25 +1,25 @@
 <section class="band" id="screens">
 	<div class="band-copy">
 		<p class="eyebrow">The app</p>
-		<h2>v3 screens, coming before submit.</h2>
-		<p>Real captures will replace these frames. Drop the files into <code>assets/screenshots/</code> using the names on each placeholder — no markup changes required.</p>
+		<h2>Shipped screens from Three Todo 3.0.</h2>
+		<p>Your three on iPhone, notes on the back of a card, Up next, Apple Watch, and iPhone Duo — on the cover and unfolded.</p>
 	</div>
 	<div class="shot-grid">
 		{% include screenshot.html
 			file="iphone-main.png"
 			ratio="iphone"
-			width="1170"
-			height="2532"
+			width="1206"
+			height="2622"
 			label="iPhone main screen"
-			hint="Your three — three equal Paper cards, Add task at the bottom."
-			alt="Three Todo on iPhone: Your three with three equal task cards."
+			hint="Your three — three Paper cards, Add task at the bottom."
+			alt="Three Todo on iPhone: Your three with three task cards and Add task."
 			caption="iPhone · Your three" %}
 
 		{% include screenshot.html
 			file="iphone-notes.png"
 			ratio="iphone"
-			width="1170"
-			height="2532"
+			width="1206"
+			height="2622"
 			label="Card flip / notes"
 			hint="A card flipped to the notes face after a double-tap."
 			alt="Three Todo on iPhone: a task card flipped to show notes."
@@ -28,31 +28,43 @@
 		{% include screenshot.html
 			file="iphone-queue.png"
 			ratio="iphone"
-			width="1170"
-			height="2532"
-			label="Queue / history"
-			hint="Up next or Your story — queue rows and the history list."
-			alt="Three Todo on iPhone: the queue (Up next) or history (Your story)."
-			caption="iPhone · Up next / Your story" %}
+			width="1206"
+			height="2622"
+			label="Up next"
+			hint="The queue of tasks waiting for a slot."
+			alt="Three Todo on iPhone: the Up next queue."
+			caption="iPhone · Up next" %}
 
-		{% include screenshot.html
-			file="watch.png"
-			ratio="watch"
-			width="396"
-			height="484"
-			label="Apple Watch"
-			hint="Redesigned Watch app showing the three, or a single focused card."
-			alt="Three Todo on Apple Watch."
-			caption="Apple Watch" %}
+		<div class="shot-pair">
+			{% include screenshot.html
+				file="watch.png"
+				ratio="watch"
+				width="422"
+				height="514"
+				label="Apple Watch"
+				hint="Your three on Apple Watch."
+				alt="Three Todo on Apple Watch: Your three."
+				caption="Apple Watch" %}
+
+			{% include screenshot.html
+				file="iphone-duo-cover.png"
+				ratio="duo-cover"
+				width="1398"
+				height="2034"
+				label="iPhone Duo cover"
+				hint="Your three on the folded cover screen."
+				alt="Three Todo on the iPhone Duo cover screen: Your three."
+				caption="iPhone Duo · cover" %}
+		</div>
 
 		{% include screenshot.html
 			file="iphone-duo.png"
 			ratio="duo"
-			width="2048"
-			height="1408"
-			label="iPhone Duo / foldable open"
-			hint="Adaptive layout with the device unfolded. The three should still read as three."
-			alt="Three Todo on an open iPhone Duo or foldable."
-			caption="iPhone Duo · open" %}
+			width="2853"
+			height="2007"
+			label="iPhone Duo unfolded"
+			hint="Unfolded inner screen: the three on one side, notes beside them."
+			alt="Three Todo on an unfolded iPhone Duo: Your three beside the notes pane."
+			caption="iPhone Duo · unfolded" %}
 	</div>
 </section>
