@@ -4,13 +4,27 @@
   var country = root.getAttribute("data-ios-country") || "us";
   if (!appId) return;
 
+  function formatStorePrice(app) {
+    if (app.currency === "TWD" && typeof app.price === "number" && isFinite(app.price)) {
+      var wholeDollars = Math.abs(app.price - Math.round(app.price)) < 1e-9;
+      return new Intl.NumberFormat("en-TW", {
+        style: "currency",
+        currency: app.currency,
+        minimumFractionDigits: wholeDollars ? 0 : 2,
+        maximumFractionDigits: wholeDollars ? 0 : 2
+      }).format(app.price);
+    }
+    return app.formattedPrice || "";
+  }
+
   window.__threeTodoAppStore = function (json) {
     if (!json || !json.results || !json.results.length) return;
     var app = json.results[0];
 
-    if (app.formattedPrice) {
+    var priceText = formatStorePrice(app);
+    if (priceText) {
       document.querySelectorAll("[data-app-price]").forEach(function (el) {
-        el.textContent = app.formattedPrice;
+        el.textContent = priceText;
       });
     }
 
