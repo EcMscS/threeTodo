@@ -1,4 +1,29 @@
+{% include locale.html %}
 <section class="band" id="gestures">
+	{% if is_zh %}
+	<div class="band-copy">
+		<p class="eyebrow">三種結果</p>
+		<h2>滑一下，就是全部的操作。</h2>
+		<p>卡片上沒有動作按鈕。往右是做完，往左是放回佇列，往下是放下。點兩下會把卡片翻到背面看備註。</p>
+	</div>
+	<ul class="gesture-grid">
+		<li class="gesture-card">
+			<span class="gesture-mark mark-done" aria-hidden="true">→</span>
+			<h3>往右滑 · 完成</h3>
+			<p>綠色區塊從左側長出來。這件事會離開你的三件事。</p>
+		</li>
+		<li class="gesture-card">
+			<span class="gesture-mark mark-defer" aria-hidden="true">←</span>
+			<h3>往左滑 · 延後</h3>
+			<p>琥珀色區塊從右側長出來。這件事會回到「接下來」的最後面。</p>
+		</li>
+		<li class="gesture-card">
+			<span class="gesture-mark mark-drop" aria-hidden="true">↓</span>
+			<h3>往下滑 · 放下</h3>
+			<p>卡片會轉成紅色，標題仍清楚可讀。放下的事有自己的清單。</p>
+		</li>
+	</ul>
+	{% else %}
 	<div class="band-copy">
 		<p class="eyebrow">The three fates</p>
 		<h2>Swipe. That’s the whole interface.</h2>
@@ -21,4 +46,5 @@
 			<p>The card washes red, and the title stays readable. Dropped has its own list.</p>
 		</li>
 	</ul>
+	{% endif %}
 </section>

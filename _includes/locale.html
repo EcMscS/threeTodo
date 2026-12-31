@@ -1,0 +1,42 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign is_zh = false %}
+{% if lang == "zh-Hant" or page.url contains "/zh-hant" %}
+	{% assign is_zh = true %}
+	{% assign lang = "zh-Hant" %}
+{% endif %}
+
+{% if is_zh %}
+	{% assign home_path = "/zh-hant/" %}
+	{% assign changelog_path = "/zh-hant/changelog/" %}
+	{% assign privacy_path = "/zh-hant/privacypolicy/" %}
+	{% assign html_lang = "zh-Hant" %}
+	{% assign ios_country = "tw" %}
+	{% assign switch_label = "English" %}
+	{% assign switch_lang = "en" %}
+{% else %}
+	{% assign home_path = "/" %}
+	{% assign changelog_path = "/changelog/" %}
+	{% assign privacy_path = "/privacypolicy/" %}
+	{% assign html_lang = "en-us" %}
+	{% assign ios_country = site.ios_app_country %}
+	{% assign switch_label = "繁體中文" %}
+	{% assign switch_lang = "zh-Hant" %}
+{% endif %}
+
+{% assign en_path = page.url | replace: "/zh-hant", "" %}
+{% if en_path == "" or en_path == nil %}
+	{% assign en_path = "/" %}
+{% endif %}
+{% assign zh_path = en_path | prepend: "/zh-hant" %}
+{% if en_path == "/" %}
+	{% assign zh_path = "/zh-hant/" %}
+{% endif %}
+{% if is_zh %}
+	{% assign switch_path = en_path %}
+	{% assign alt_en_path = en_path %}
+	{% assign alt_zh_path = page.url %}
+{% else %}
+	{% assign switch_path = zh_path %}
+	{% assign alt_en_path = page.url %}
+	{% assign alt_zh_path = zh_path %}
+{% endif %}

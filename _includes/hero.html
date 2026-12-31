@@ -1,9 +1,17 @@
+{% include locale.html %}
 <section class="hero">
 	<div class="hero-copy">
+		{% if is_zh %}
+		<p class="eyebrow">第 3 版</p>
+		<h1>一次只放三件事。</h1>
+		<p class="tagline">為拖延的人而做，也由拖延的人來做。</p>
+		<p class="lede">一次只放三件事。每件事只有完成、延後，或放下。這個限制就是重點——一份不打擾你的安靜清單。</p>
+		{% else %}
 		<p class="eyebrow">Version 3</p>
 		<h1>Three tasks at a time.</h1>
 		<p class="tagline">{{ site.app_tagline }}</p>
 		<p class="lede">{{ site.app_description }}</p>
+		{% endif %}
 		{% include store-badge.html %}
 	</div>
 	{% include illustration.html %}

@@ -1,17 +1,34 @@
+{% include locale.html %}
 <head>
 	<meta charset="utf-8">
 	<meta http-equiv="x-ua-compatible" content="ie=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 	<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.page_title }}</title>
+	{% if is_zh %}
+	<meta name="description" content="一次只放三件事。完成、延後，或放下。給容易拖延的人用的、安靜的待辦清單。">
+	{% else %}
 	<meta name="description" content="{% if site.app_tagline %}{{ site.app_tagline }} {% endif %}{{ site.app_description }}">
+	{% endif %}
 	<meta name="theme-color" content="#FAF7F2">
 
 	<meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ site.page_title }}">
+	{% if is_zh %}
+	<meta property="og:description" content="一次只放三件事。每件事只有完成、延後，或放下。這個限制就是重點——一份不打擾你的安靜清單。">
+	<meta property="og:locale" content="zh_TW">
+	<meta property="og:locale:alternate" content="en_US">
+	{% else %}
 	<meta property="og:description" content="{{ site.app_description }}">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:locale:alternate" content="zh_TW">
+	{% endif %}
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="{{ page.url | absolute_url }}">
 	<meta property="og:image" content="{{ site.app_icon | absolute_url }}">
+
+	<link rel="alternate" hreflang="en" href="{{ alt_en_path | absolute_url }}">
+	<link rel="alternate" hreflang="zh-Hant" href="{{ alt_zh_path | absolute_url }}">
+	<link rel="alternate" hreflang="x-default" href="{{ alt_en_path | absolute_url }}">
 
 	<link rel="icon" href="{{ site.app_icon | relative_url }}">
 	<link rel="apple-touch-icon" href="{{ site.app_icon | relative_url }}">

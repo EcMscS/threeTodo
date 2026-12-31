@@ -1,20 +1,25 @@
+{% include locale.html %}
 <header class="site-header">
 	<div class="site-header-inner">
-		<a class="brand" href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>
+		<a class="brand" href="{{ home_path | relative_url }}" {% if page.url == home_path %}aria-current="page"{% endif %}>
 			<img class="brand-icon" src="{{ site.app_icon | relative_url }}" alt="" width="40" height="40">
 			<span class="brand-name">{{ site.app_name }}</span>
 		</a>
-		<nav class="site-nav" aria-label="Site">
+		<nav class="site-nav" aria-label="{% if is_zh %}網站{% else %}Site{% endif %}">
 			<ul>
 				{% for nav_page in site.pages %}
-					{% if nav_page.include_in_header == true %}
+					{% assign nav_lang = nav_page.lang | default: "en" %}
+					{% if nav_page.include_in_header == true and nav_lang == lang %}
 					<li>
 						<a href="{{ nav_page.url | relative_url }}" {% if page.url == nav_page.url %}aria-current="page"{% endif %}>{{ nav_page.title }}</a>
 					</li>
 					{% endif %}
 				{% endfor %}
 				<li>
-					<a href="{{ '/privacypolicy/' | relative_url }}" {% if page.url == '/privacypolicy/' %}aria-current="page"{% endif %}>Privacy</a>
+					<a href="{{ privacy_path | relative_url }}" {% if page.url == privacy_path %}aria-current="page"{% endif %}>{% if is_zh %}隱私權{% else %}Privacy{% endif %}</a>
+				</li>
+				<li class="lang-switch">
+					<a href="{{ switch_path | relative_url }}" lang="{{ switch_lang }}" hreflang="{{ switch_lang }}">{{ switch_label }}</a>
 				</li>
 			</ul>
 		</nav>

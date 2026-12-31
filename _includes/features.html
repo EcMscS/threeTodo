@@ -1,4 +1,30 @@
+{% include locale.html %}
 <section class="band" id="around">
+	{% if is_zh %}
+	<div class="band-copy">
+		<p class="eyebrow">三件事以外</p>
+		<h2>其餘的先等著。你的紀錄會留著。</h2>
+		<p>Three Todo 不是一般的任務管理工具。佇列、紀錄和備註，都是為了守住這三件事——不是為了讓清單愈長愈好。</p>
+	</div>
+	<ul class="feature-grid">
+		<li class="feature-card">
+			<h3>接下來</h3>
+			<p>三件事以外的項目都在佇列裡等。空出一個位置時，最上面那件會自己補上。不用手動重排。</p>
+		</li>
+		<li class="feature-card">
+			<h3>你的紀錄</h3>
+			<p>做完、延後或放下的事都會留下。這是一份安靜的紀錄，不是計分板。</p>
+		</li>
+		<li class="feature-card">
+			<h3>已放下</h3>
+			<p>放下是正式的動作。放下的事有自己的位置，不會一直纏著清單。</p>
+		</li>
+		<li class="feature-card">
+			<h3>背面的備註</h3>
+			<p>點兩下把卡片翻過來。備註寫在背面，也看得到加入時間，以及你延後過幾次。</p>
+		</li>
+	</ul>
+	{% else %}
 	<div class="band-copy">
 		<p class="eyebrow">Around your three</p>
 		<h2>The rest waits. Your story stays.</h2>
@@ -22,9 +48,38 @@
 			<p>Double-tap a card to flip it. Notes live on the reverse, with when it was added and how often you’ve deferred it.</p>
 		</li>
 	</ul>
+	{% endif %}
 </section>
 
 <section class="band" id="everywhere">
+	{% if is_zh %}
+	<div class="band-copy">
+		<p class="eyebrow">每個螢幕都一樣</p>
+		<h2>同一組三件事，走到哪都在。</h2>
+	</div>
+	<ul class="feature-grid">
+		<li class="feature-card">
+			<h3>iCloud 同步</h3>
+			<p>你的三件事、佇列和紀錄，會在 iPhone、iPad 和 Apple Watch 之間保持一致。</p>
+		</li>
+		<li class="feature-card">
+			<h3>Apple Watch</h3>
+			<p>重新設計的 Watch App，一眼就能看到你的三件事——一樣可以完成、延後和放下。</p>
+		</li>
+		<li class="feature-card">
+			<h3>iPhone Duo</h3>
+			<p>闔上時，封面就能看到你的三件事。展開後，三件事留在一側，旁邊是備註、待處理或紀錄——仍然是三件，其餘內容也看得到。</p>
+		</li>
+		<li class="feature-card">
+			<h3>Siri 與捷徑</h3>
+			<p>可以說 “Add Task” 或 “Show my three.” 就算雙手忙著，這個限制也不會鬆開。</p>
+		</li>
+		<li class="feature-card">
+			<h3>使用方式</h3>
+			<p>App 裡有一段簡短教學，滑第一張卡片之前，就能先看懂這些手勢。</p>
+		</li>
+	</ul>
+	{% else %}
 	<div class="band-copy">
 		<p class="eyebrow">On every screen</p>
 		<h2>The same three, wherever you are.</h2>
@@ -51,4 +106,5 @@
 			<p>A short tutorial lives in the app, so the gestures are clear before you swipe the first card.</p>
 		</li>
 	</ul>
+	{% endif %}
 </section>

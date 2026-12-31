@@ -1,10 +1,48 @@
+{% include locale.html %}
 <section class="band" id="screens">
 	<div class="band-copy">
+		{% if is_zh %}
+		<p class="eyebrow">App 畫面</p>
+		<h2>Three Todo 3.0 的實際畫面。</h2>
+		<p>iPhone 上的三件事、卡片背面的備註、接下來、Apple Watch，以及 iPhone Duo 的封面與展開畫面。</p>
+		{% else %}
 		<p class="eyebrow">The app</p>
 		<h2>Shipped screens from Three Todo 3.0.</h2>
 		<p>Your three on iPhone, notes on the back of a card, Up next, Apple Watch, and iPhone Duo — on the cover and unfolded.</p>
+		{% endif %}
 	</div>
 	<div class="shot-grid">
+		{% if is_zh %}
+		{% include screenshot.html
+			file="iphone-main.png"
+			ratio="iphone"
+			width="1206"
+			height="2622"
+			label="iPhone 主畫面"
+			hint="你的三件事——三張 Paper 卡片，底部是加入任務。"
+			alt="iPhone 上的 Three Todo：你的三件事，三張任務卡片與加入任務。"
+			caption="iPhone · 你的三件事" %}
+
+		{% include screenshot.html
+			file="iphone-notes.png"
+			ratio="iphone"
+			width="1206"
+			height="2622"
+			label="翻面 / 備註"
+			hint="點兩下後，卡片翻到備註那一面。"
+			alt="iPhone 上的 Three Todo：任務卡片翻到備註面。"
+			caption="iPhone · 備註" %}
+
+		{% include screenshot.html
+			file="iphone-queue.png"
+			ratio="iphone"
+			width="1206"
+			height="2622"
+			label="接下來"
+			hint="正在等候空位的任務佇列。"
+			alt="iPhone 上的 Three Todo：接下來的佇列。"
+			caption="iPhone · 接下來" %}
+		{% else %}
 		{% include screenshot.html
 			file="iphone-main.png"
 			ratio="iphone"
@@ -34,8 +72,30 @@
 			hint="The queue of tasks waiting for a slot."
 			alt="Three Todo on iPhone: the Up next queue."
 			caption="iPhone · Up next" %}
+		{% endif %}
 
 		<div class="shot-pair">
+			{% if is_zh %}
+			{% include screenshot.html
+				file="watch.png"
+				ratio="watch"
+				width="422"
+				height="514"
+				label="Apple Watch"
+				hint="Apple Watch 上的三件事。"
+				alt="Apple Watch 上的 Three Todo：你的三件事。"
+				caption="Apple Watch" %}
+
+			{% include screenshot.html
+				file="iphone-duo-cover.png"
+				ratio="duo-cover"
+				width="1398"
+				height="2034"
+				label="iPhone Duo 封面"
+				hint="闔上時，封面顯示你的三件事。"
+				alt="iPhone Duo 封面螢幕上的 Three Todo：你的三件事。"
+				caption="iPhone Duo · 封面" %}
+			{% else %}
 			{% include screenshot.html
 				file="watch.png"
 				ratio="watch"
@@ -55,8 +115,20 @@
 				hint="Your three on the folded cover screen."
 				alt="Three Todo on the iPhone Duo cover screen: Your three."
 				caption="iPhone Duo · cover" %}
+			{% endif %}
 		</div>
 
+		{% if is_zh %}
+		{% include screenshot.html
+			file="iphone-duo.png"
+			ratio="duo"
+			width="2853"
+			height="2007"
+			label="iPhone Duo 展開"
+			hint="展開後的內螢幕：三件事在一側，備註在旁邊。"
+			alt="展開的 iPhone Duo 上的 Three Todo：你的三件事旁邊是備註欄。"
+			caption="iPhone Duo · 展開" %}
+		{% else %}
 		{% include screenshot.html
 			file="iphone-duo.png"
 			ratio="duo"
@@ -66,5 +138,6 @@
 			hint="Unfolded inner screen: the three on one side, notes beside them."
 			alt="Three Todo on an unfolded iPhone Duo: Your three beside the notes pane."
 			caption="iPhone Duo · unfolded" %}
+		{% endif %}
 	</div>
 </section>

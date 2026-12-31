@@ -1,10 +1,11 @@
+{% include locale.html %}
 <!DOCTYPE html>
-<html lang="en-us" data-theme="paper" data-ios-app-id="{{ site.ios_app_id }}" data-ios-country="{{ site.ios_app_country }}">
+<html lang="{{ html_lang }}" data-theme="paper" data-ios-app-id="{{ site.ios_app_id }}" data-ios-country="{{ ios_country }}">
 
 {% include head.html %}
 
-<body class="{% if page.url == '/' %}is-home{% else %}is-page{% endif %}">
-	<a class="skip-link" href="#main">Skip to content</a>
+<body class="{% if page.url == '/' or page.url == '/zh-hant/' %}is-home{% else %}is-page{% endif %}">
+	<a class="skip-link" href="#main">{% if is_zh %}跳到主要內容{% else %}Skip to content{% endif %}</a>
 	{% include header.html %}
 	<main id="main">
 		{{ content }}

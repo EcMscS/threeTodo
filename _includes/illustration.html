@@ -1,4 +1,43 @@
+{% include locale.html %}
 <figure class="illust">
+	{% if is_zh %}
+	<div class="illust-stage" role="img" aria-label="三張 Paper 風格任務卡片的示意圖。這不是 App 截圖。">
+		<p class="illust-badge">示意圖</p>
+		<div class="illust-nav" aria-hidden="true">
+			<span class="illust-nav-btn">
+				<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h6"/></svg>
+			</span>
+			<div class="illust-nav-center">
+				<span class="illust-day">你的三件事</span>
+			</div>
+			<span class="illust-nav-btn">
+				<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+			</span>
+		</div>
+
+		<div class="illust-card illust-card--lead">
+			<p class="illust-title">寫那張感謝卡</p>
+			<p class="illust-note">寫短一點。就是上週那張。</p>
+			<p class="illust-age">2 小時前加入</p>
+		</div>
+		<div class="illust-card">
+			<p class="illust-title">清一下廚房檯面</p>
+			<p class="illust-age">昨天加入</p>
+		</div>
+		<div class="illust-card">
+			<p class="illust-title">打給媽媽</p>
+			<p class="illust-note">只是想問聲好。</p>
+			<p class="illust-age">3 天前加入</p>
+		</div>
+
+		<div class="illust-gestures" aria-hidden="true">
+			<span class="chip chip-done">→ 完成</span>
+			<span class="chip chip-defer">← 延後</span>
+			<span class="chip chip-drop">↓ 放下</span>
+		</div>
+	</div>
+	<figcaption>Paper 風格示意圖——不是 App 截圖。</figcaption>
+	{% else %}
 	<div class="illust-stage" role="img" aria-label="Stylized illustration of three Paper task cards. This is not a screenshot of the app.">
 		<p class="illust-badge">Illustration</p>
 		<div class="illust-nav" aria-hidden="true">
@@ -35,4 +74,5 @@
 		</div>
 	</div>
 	<figcaption>Illustration of the Paper look — not a screenshot of the app.</figcaption>
+	{% endif %}
 </figure>

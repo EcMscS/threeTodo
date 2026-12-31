@@ -1,8 +1,15 @@
+{% include locale.html %}
 <section class="band band-cta" id="download">
 	<div class="band-copy">
+		{% if is_zh %}
+		<p class="eyebrow">App Store</p>
+		<h2>從三件事開始。</h2>
+		<p>Three Todo 適用於 iPhone、iPad 和 Apple Watch。</p>
+		{% else %}
 		<p class="eyebrow">On the App Store</p>
 		<h2>Start with three.</h2>
 		<p>Three Todo for iPhone, iPad, and Apple Watch.</p>
+		{% endif %}
 	</div>
 	{% include store-badge.html class="store--center" %}
 </section>
